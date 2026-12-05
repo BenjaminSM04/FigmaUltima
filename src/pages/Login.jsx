@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
-import { Navigate, useNavigate } from "react-router-dom";
+import { Link, Navigate, useNavigate } from "react-router-dom";
 import { motion, useAnimation } from "motion/react";
 import { ROLES, USUARIOS } from "../data/catalogos";
 import { useApp } from "../store/AppContext";
 import { Boton, Campo, Selector } from "../components/ui";
 import Icono, { Logo } from "../components/Icono";
+import { Tienda } from "../components/Ilustraciones";
 import { dur, ease, temblor } from "../ui/motion";
 
 const BENEFICIOS = [
@@ -71,10 +72,12 @@ export default function Login() {
               </motion.li>
             ))}
           </ul>
+          <Tienda className="login-foto" />
         </motion.div>
       </section>
 
       <section className="login-formulario">
+        <Link to="/" className="login-volver">← Volver al inicio</Link>
         <motion.form
           className="login-tarjeta"
           onSubmit={entrar}

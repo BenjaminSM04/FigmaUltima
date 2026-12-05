@@ -4,6 +4,7 @@ import { AppProvider, useApp } from "./store/AppContext";
 import { puedeVer, ROLES } from "./data/catalogos";
 import Layout from "./components/Layout";
 import Login from "./pages/Login";
+import Inicio from "./pages/Inicio";
 import Panel from "./pages/Panel";
 import NuevoPedido from "./pages/NuevoPedido";
 import Pedidos from "./pages/Pedidos";
@@ -17,19 +18,20 @@ import Precios from "./pages/Precios";
 function Protegida({ children }) {
   const { sesion } = useApp();
   const { pathname } = useLocation();
-  if (!sesion) return <Navigate to="/login" replace />;
+  if (!sesion) return <Navigate to="/" replace />;
   if (!puedeVer(sesion.rol, pathname)) return <Navigate to={ROLES[sesion.rol].inicio} replace />;
   return children;
 }
 
-function Inicio() {
+function Redirigir() {
   const { sesion } = useApp();
-  return <Navigate to={sesion ? ROLES[sesion.rol].inicio : "/login"} replace />;
+  return <Navigate to={sesion ? ROLES[sesion.rol].inicio : "/"} replace />;
 }
 
 function Rutas() {
   return (
     <Routes>
+      <Route path="/" element={<Inicio />} />
       <Route path="/login" element={<Login />} />
       <Route element={<Protegida><Layout /></Protegida>}>
         <Route path="/panel" element={<Protegida><Panel /></Protegida>} />
@@ -41,7 +43,7 @@ function Rutas() {
         <Route path="/domicilio" element={<Protegida><Domicilio /></Protegida>} />
         <Route path="/precios" element={<Protegida><Precios /></Protegida>} />
       </Route>
-      <Route path="*" element={<Inicio />} />
+      <Route path="*" element={<Redirigir />} />
     </Routes>
   );
 }

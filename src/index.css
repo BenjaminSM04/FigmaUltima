@@ -532,3 +532,78 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 4px 0; width: 100%;
   .visita-acciones { width: 100%; }
   .visita-acciones .btn { flex: 1; }
 }
+
+/* ---------- Login: foto de la lavandería ---------- */
+.login-foto { width: 100%; max-width: 440px; margin-top: 20px; border-radius: var(--radius-xl); box-shadow: 0 20px 40px rgba(0,0,0,.35); display: block; }
+.login-formulario { position: relative; }
+.login-volver { position: absolute; top: 20px; left: 24px; font-size: 13px; font-weight: 500; }
+
+/* ---------- Página de inicio (landing) ---------- */
+.landing { background: var(--surface); scroll-behavior: smooth; }
+html { scroll-behavior: smooth; }
+.landing-barra { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 24px; padding: 12px 48px; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+.landing-marca { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; color: var(--text); }
+.landing-marca:hover { text-decoration: none; }
+.landing-nav { display: flex; gap: 24px; margin-left: auto; }
+.landing-nav a { color: var(--text-muted); font-weight: 500; }
+.landing-nav a:hover { color: var(--primary); text-decoration: none; }
+.landing-login { background: var(--primary); color: #fff; font-weight: 600; padding: 9px 20px; border-radius: 999px; transition: background var(--t-rapida); }
+.landing-login:hover { background: var(--primary-dark); text-decoration: none; }
+.landing-hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; padding: 72px 48px 64px; max-width: 1200px; margin: 0 auto; }
+.landing-etiqueta { display: inline-block; background: var(--accent-soft); color: var(--info); font-weight: 600; font-size: 13px; padding: 6px 14px; border-radius: 999px; }
+.landing-hero h1 { font-size: 56px; line-height: 1.08; letter-spacing: -0.03em; margin: 18px 0; }
+.landing-hero h1 em { font-style: normal; color: var(--primary); }
+.landing-hero p { font-size: 18px; color: var(--text-muted); max-width: 520px; }
+.landing-acciones { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+.landing-cta { display: inline-block; background: var(--primary); color: #fff; font-weight: 600; font-size: 16px; padding: 14px 28px; border-radius: 999px; box-shadow: 0 8px 20px rgba(29,91,216,.3); transition: transform var(--t-rapida), background var(--t-rapida); }
+.landing-cta:hover { background: var(--primary-dark); transform: translateY(-1px); text-decoration: none; }
+.landing-cta.secundario { background: var(--primary-soft); color: var(--primary); box-shadow: none; }
+.landing-cta.claro { background: #fff; color: var(--primary); }
+.landing-hero-imagen { position: relative; }
+.landing-hero-imagen svg { width: 100%; display: block; border-radius: 24px; box-shadow: var(--shadow-pop); }
+.landing-chip { position: absolute; left: -16px; bottom: 28px; display: flex; align-items: center; gap: 8px; background: #fff; padding: 10px 16px; border-radius: 999px; box-shadow: var(--shadow-pop); font-weight: 600; font-size: 13px; }
+.landing-punto { width: 10px; height: 10px; border-radius: 50%; background: var(--success); }
+.landing-cifras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; max-width: 1000px; margin: 0 auto; padding: 0 48px 24px; text-align: center; }
+.landing-cifras strong { display: block; font-size: 38px; color: var(--primary); letter-spacing: -0.02em; }
+.landing-cifras span { color: var(--text-muted); }
+.landing-seccion { padding: 72px 48px; }
+.landing-titulo { text-align: center; max-width: 640px; margin: 0 auto 40px; }
+.landing-titulo.izq { text-align: left; margin: 0 0 28px; }
+.landing-titulo h2, .landing-final h2 { font-size: 36px; letter-spacing: -0.02em; line-height: 1.15; }
+.landing-titulo p { color: var(--text-muted); font-size: 17px; margin-top: 10px; }
+.landing-grilla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1100px; margin: 0 auto; }
+.landing-tarjeta { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 28px; transition: transform .2s, box-shadow .2s; }
+.landing-tarjeta:hover { transform: translateY(-4px); box-shadow: var(--shadow-pop); }
+.landing-tarjeta h3 { font-size: 19px; margin: 14px 0 6px; }
+.landing-tarjeta p { color: var(--text-muted); }
+.landing-icono { width: 40px; height: 40px; border-radius: 12px; background: var(--primary); color: #fff; display: grid; place-items: center; }
+.landing-oscura { background: var(--sidebar); color: #fff; }
+.landing-oscura .landing-titulo p { color: rgba(255,255,255,.7); }
+.landing-dos { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; max-width: 1100px; margin: 0 auto; }
+.landing-pasos { display: flex; flex-direction: column; gap: 22px; }
+.landing-pasos li { display: flex; gap: 16px; }
+.landing-pasos h3 { font-size: 19px; }
+.landing-pasos p { color: rgba(255,255,255,.7); margin-top: 4px; }
+.landing-num { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--accent); color: var(--sidebar); font-weight: 700; display: grid; place-items: center; }
+.landing-imagen-lavadoras svg { width: 100%; display: block; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,.4); }
+.landing-grilla.tres .landing-tarjeta { text-align: center; }
+.landing-final { margin: 0 48px 72px; padding: 64px 24px; text-align: center; border-radius: 28px; color: #fff; background: linear-gradient(135deg, var(--primary), var(--accent)); }
+.landing-final p { margin: 12px 0 26px; font-size: 17px; opacity: .92; }
+.landing-pie { text-align: center; padding: 24px; color: var(--text-muted); border-top: 1px solid var(--border); font-size: 13px; }
+
+@media (max-width: 900px) {
+  .landing-barra { padding: 10px 16px; gap: 12px; }
+  .landing-nav { display: none; }
+  .landing-login { margin-left: auto; }
+  .landing-hero { grid-template-columns: 1fr; padding: 36px 20px; gap: 32px; }
+  .landing-hero h1 { font-size: 36px; }
+  .landing-hero p { font-size: 16px; }
+  .landing-chip { left: 8px; }
+  .landing-cifras { grid-template-columns: repeat(2, 1fr); padding: 0 20px 8px; }
+  .landing-seccion { padding: 48px 20px; }
+  .landing-titulo h2, .landing-final h2 { font-size: 28px; }
+  .landing-grilla, .landing-dos { grid-template-columns: 1fr; }
+  .landing-final { margin: 0 16px 48px; }
+  .login-foto { display: none; }
+  .login-volver { color: #fff; left: 16px; top: -34px; }
+}
